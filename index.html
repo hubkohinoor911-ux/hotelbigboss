@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Big Boss - Luxury Accommodation in Samastipur</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>🏨 Hotel Big Boss</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#rooms">Rooms</a></li>
+                <li><a href="#amenities">Amenities</a></li>
+                <li><a href="#location">Location</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact" class="btn-primary">Book Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Experience Luxury & Comfort</h2>
+            <p>Unparalleled luxury accommodation with modern amenities</p>
+            <button class="btn-large" onclick="scrollToBooking()">Book Your Stay</button>
+        </div>
+    </section>
+
+    <!-- Search & Booking Section -->
+    <section class="booking-section">
+        <div class="container">
+            <h3>Find Your Perfect Stay</h3>
+            <div class="booking-form">
+                <div class="form-group">
+                    <label>Check-in</label>
+                    <input type="date" id="checkIn" value="2026-05-17">
+                </div>
+                <div class="form-group">
+                    <label>Check-out</label>
+                    <input type="date" id="checkOut" value="2026-05-18">
+                </div>
+                <div class="form-group">
+                    <label>Guests</label>
+                    <select id="guests">
+                        <option>1 Adult</option>
+                        <option selected>2 Adults</option>
+                        <option>3 Adults</option>
+                    </select>
+                </div>
+                <button class="btn-primary" onclick="updateSearch()">Search</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <h2>About Hotel Big Boss</h2>
+            <p>Experience unparalleled luxury and comfort in the opulent rooms which are full of modern amenities of the luxurious HOTEL BIG BOSS. Located on the Samastipur-Tajpur road, just 2.2 km from the railway station, we offer the perfect blend of convenience and comfort.</p>
+            <div class="highlight-badges">
+                <div class="badge">
+                    <i class="fas fa-star"></i>
+                    <span>3.9/5 - Very Good</span>
+                </div>
+                <div class="badge">
+                    <i class="fas fa-home"></i>
+                    <span>46 Ratings</span>
+                </div>
+                <div class="badge">
+                    <i class="fas fa-check"></i>
+                    <span>Free Cancellation</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section id="rooms" class="rooms">
+        <div class="container">
+            <h2>Room Types</h2>
+            <div class="rooms-grid">
+                <!-- Deluxe Room -->
+                <div class="room-card">
+                    <div class="room-image deluxe-room"></div>
+                    <div class="room-info">
+                        <h3>Deluxe Room</h3>
+                        <div class="room-details">
+                            <p><i class="fas fa-users"></i> Max 3 Guests</p>
+                            <p><i class="fas fa-ruler"></i> 144 sq.ft (13 sq.mt)</p>
+                            <p><i class="fas fa-bed"></i> 1 King Bed</p>
+                            <p><i class="fas fa-bath"></i> 1 Bathroom</p>
+                        </div>
+                        <div class="amenities-list">
+                            <span class="amenity-tag">Air Conditioning</span>
+                            <span class="amenity-tag">Housekeeping</span>
+                            <span class="amenity-tag">In-room Dining</span>
+                        </div>
+                        <div class="pricing">
+                            <div class="price-option">
+                                <h4>Room Only</h4>
+                                <p class="original-price">₹2,299</p>
+                                <p class="price">₹2,001</p>
+                                <p class="taxes">+₹276 taxes & fees</p>
+                                <button class="btn-book">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Executive Room -->
+                <div class="room-card">
+                    <div class="room-image executive-room"></div>
+                    <div class="room-info">
+                        <h3>Executive Room</h3>
+                        <div class="room-details">
+                            <p><i class="fas fa-users"></i> Max 3 Guests</p>
+                            <p><i class="fas fa-ruler"></i> 288 sq.ft (27 sq.mt)</p>
+                            <p><i class="fas fa-bed"></i> 1 King Bed</p>
+                            <p><i class="fas fa-bath"></i> 1 Bathroom</p>
+                        </div>
+                        <div class="amenities-list">
+                            <span class="amenity-tag">Air Conditioning</span>
+                            <span class="amenity-tag">Laundry Service</span>
+                            <span class="amenity-tag">In-room Dining</span>
+                        </div>
+                        <div class="pricing">
+                            <div class="price-option">
+                                <h4>Room Only</h4>
+                                <p class="original-price">₹2,999</p>
+                                <p class="price">₹2,610</p>
+                                <p class="taxes">+₹360 taxes & fees</p>
+                                <button class="btn-book">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Premium Room -->
+                <div class="room-card">
+                    <div class="room-image premium-room"></div>
+                    <div class="room-info">
+                        <h3>Premium Room</h3>
+                        <div class="room-details">
+                            <p><i class="fas fa-users"></i> Max 3 Guests</p>
+                            <p><i class="fas fa-ruler"></i> 360 sq.ft (33 sq.mt)</p>
+                            <p><i class="fas fa-bed"></i> 1 King Bed</p>
+                            <p><i class="fas fa-bath"></i> 1 Bathroom</p>
+                        </div>
+                        <div class="amenities-list">
+                            <span class="amenity-tag">Air Conditioning</span>
+                            <span class="amenity-tag">Laundry Service</span>
+                            <span class="amenity-tag">Premium Amenities</span>
+                        </div>
+                        <div class="pricing">
+                            <div class="price-option">
+                                <h4>Room Only</h4>
+                                <p class="original-price">₹3,600</p>
+                                <p class="price">₹3,132</p>
+                                <p class="taxes">+₹432 taxes & fees</p>
+                                <button class="btn-book">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section id="amenities" class="amenities">
+        <div class="container">
+            <h2>Hotel Amenities</h2>
+            <div class="amenities-grid">
+                <div class="amenity-item">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Restaurant</h3>
+                    <p>Multi-cuisine restaurant with delicious food</p>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-concierge-bell"></i>
+                    <h3>Butler Services</h3>
+                    <p>Personalized butler service for guests</p>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-cocktail"></i>
+                    <h3>Lounge</h3>
+                    <p>Comfortable lounge for relaxation</p>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-wifi"></i>
+                    <h3>Free WiFi</h3>
+                    <p>High-speed internet connection</p>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-wifi"></i>
+                    <h3>LAN Connection</h3>
+                    <p>Dedicated LAN for business travelers</p>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Power Backup</h3>
+                    <p>24/7 power backup facility</p>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-smoking"></i>
+                    <h3>Smoking Rooms</h3>
+                    <p>Designated smoking areas</p>
+                </div>
+                <div class="amenity-item">
+                    <i class="fas fa-spa"></i>
+                    <h3>Activities</h3>
+                    <p>Various activities & nearby attractions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="location">
+        <div class="container">
+            <h2>Location & Transportation</h2>
+            <div class="location-content">
+                <div class="location-info">
+                    <h3>Address</h3>
+                    <p>AT BHOLA TALKIES GUMTI, C/O HOTEL BIG BOSS,<br>WARD NO.03, TAJPUR ROAD, DHARAMPUR,<br>Samastipur, Bihar, 848101</p>
+                    
+                    <h3>Nearby Transportation</h3>
+                    <div class="transport-list">
+                        <div class="transport-item">
+                            <i class="fas fa-train"></i>
+                            <div>
+                                <h4>Samastipur Junction Railway Station</h4>
+                                <p>2.2 km drive</p>
+                            </div>
+                        </div>
+                        <div class="transport-item">
+                            <i class="fas fa-plane"></i>
+                            <div>
+                                <h4>Darbhanga Airport</h4>
+                                <p>47.8 km away</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-placeholder">
+                    <div class="map-image">
+                        <p>📍 Samastipur, Bihar</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <h2>Guest Reviews</h2>
+            <div class="rating-summary">
+                <div class="rating-large">3.9</div>
+                <div class="rating-text">
+                    <p>Very Good</p>
+                    <p>Based on 46 ratings & 19 reviews</p>
+                </div>
+                <div class="rating-breakdown">
+                    <div class="rating-bar">
+                        <span>Excellent</span>
+                        <div class="bar"><div class="fill" style="width: 37%"></div></div>
+                        <span>37%</span>
+                    </div>
+                    <div class="rating-bar">
+                        <span>Very Good</span>
+                        <div class="bar"><div class="fill" style="width: 37%"></div></div>
+                        <span>37%</span>
+                    </div>
+                    <div class="rating-bar">
+                        <span>Average</span>
+                        <div class="bar"><div class="fill" style="width: 11%"></div></div>
+                        <span>11%</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="reviews-grid">
+                <div class="review-card excellent">
+                    <div class="review-header">
+                        <div class="review-rating">5.0 ⭐</div>
+                        <span class="review-tag">Excellent</span>
+                    </div>
+                    <h4>Excellent Stay</h4>
+                    <p>"Room services provided is good. I like the room very much. Obviously fantastic day was. Thanks from my side."</p>
+                    <p class="review-meta">- shivansh o. | Sep 2025 | Executive Room</p>
+                </div>
+
+                <div class="review-card good">
+                    <div class="review-header">
+                        <div class="review-rating">4.0 ⭐</div>
+                        <span class="review-tag">Good</span>
+                    </div>
+                    <h4>Bigg Boss Hotel Experience</h4>
+                    <p>"Property food and location was good. Amenities and room services were good. Staff's were well behaved and cooperative."</p>
+                    <p class="review-meta">- md j. | Jul 2025 | Deluxe Room</p>
+                </div>
+
+                <div class="review-card excellent">
+                    <div class="review-header">
+                        <div class="review-rating">5.0 ⭐</div>
+                        <span class="review-tag">Excellent</span>
+                    </div>
+                    <h4>Very Good Service</h4>
+                    <p>"Very good location. The staff is welcoming and eager to help. Hotel is clean and well kept."</p>
+                    <p class="review-meta">- praveen s. | Apr 2024 | Executive Room</p>
+                </div>
+
+                <div class="review-card good">
+                    <div class="review-header">
+                        <div class="review-rating">4.0 ⭐</div>
+                        <span class="review-tag">Good</span>
+                    </div>
+                    <h4>Good Location & Service</h4>
+                    <p>"Property was very good and location was good. Client was very happy with service given. Restaurant service and food is perfect."</p>
+                    <p class="review-meta">- amrendra k. | Jan 2024 | Premium Room</p>
+                </div>
+
+                <div class="review-card good">
+                    <div class="review-header">
+                        <div class="review-rating">4.0 ⭐</div>
+                        <span class="review-tag">Good</span>
+                    </div>
+                    <h4>Best Place to Stay in Samastipur</h4>
+                    <p>"Food taste good. Hygienic place. Courteous staff and great atmosphere."</p>
+                    <p class="review-meta">- maiyur r. | May 2022 | Deluxe Room</p>
+                </div>
+
+                <div class="review-card excellent">
+                    <div class="review-header">
+                        <div class="review-rating">5.0 ⭐</div>
+                        <span class="review-tag">Excellent</span>
+                    </div>
+                    <h4>Beautiful Decoration</h4>
+                    <p>"We are so happy in stay here. So beautiful decoration in this hotel. Everything is so good."</p>
+                    <p class="review-meta">- vicky g. | Apr 2022 | Deluxe Room</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Rules Section -->
+    <section class="rules">
+        <div class="container">
+            <h2>Property Rules</h2>
+            <div class="rules-grid">
+                <div class="rule-card">
+                    <h3>Check-in & Check-out</h3>
+                    <p><strong>Check-in:</strong> 12 PM</p>
+                    <p><strong>Check-out:</strong> 12 PM</p>
+                </div>
+                <div class="rule-card">
+                    <h3>Guest Policy</h3>
+                    <ul>
+                        <li>Primary guest must be 18+ years</li>
+                        <li>Unmarried couples not allowed</li>
+                        <li>Groups with only male guests not allowed</li>
+                    </ul>
+                </div>
+                <div class="rule-card">
+                    <h3>ID & Documentation</h3>
+                    <ul>
+                        <li>Passport accepted</li>
+                        <li>Aadhaar accepted</li>
+                        <li>Driving License accepted</li>
+                        <li>Govt. ID accepted</li>
+                    </ul>
+                </div>
+                <div class="rule-card">
+                    <h3>General Rules</h3>
+                    <ul>
+                        <li>Pets are not allowed</li>
+                        <li>Outside food not allowed</li>
+                        <li>No smoking within premises</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <section id="contact" class="booking-modal">
+        <div class="modal-content">
+            <h2>Complete Your Booking</h2>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label>Full Name *</label>
+                    <input type="text" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Email *</label>
+                        <input type="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone *</label>
+                        <input type="tel" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Room Type *</label>
+                        <select required>
+                            <option>Select Room Type</option>
+                            <option>Deluxe Room</option>
+                            <option>Executive Room</option>
+                            <option>Premium Room</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Number of Guests *</label>
+                        <select required>
+                            <option>1</option>
+                            <option selected>2</option>
+                            <option>3</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="btn-primary">Complete Booking</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Hotel Big Boss</h4>
+                    <p>Experience luxury and comfort with world-class amenities</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#rooms">Rooms</a></li>
+                        <li><a href="#amenities">Amenities</a></li>
+                        <li><a href="#location">Location</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📍 Samastipur, Bihar - 848101</p>
+                    <p>📞 +91 XXXXXXXXXX</p>
+                    <p>📧 info@hotelbigboss.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hotel Big Boss. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
